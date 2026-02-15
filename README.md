@@ -1,0 +1,1 @@
+# Algorithmic Transparency Tools\n\nAlgorithmic Transparency Tools - Evidence-based systemic critique.\n\nKeywords: algorithm, transparency\n\nView full investigation: https://ai-labor-truth.manus.space
